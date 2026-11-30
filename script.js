@@ -5,7 +5,7 @@
 
 const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzQGO_Ll-Hc40udLnxqwU1GJoQ3NjksIvuoek6se-GAkAIqWJhP-5FShwus5eGZLgAb/exec';
 
-const ADMIN_CREDENTIAL   = { user: 'admin', pass: '12345' };
+const ADMIN_CREDENTIAL   = { user: 'admin', pass: '1234' };
 const SISWA_DEFAULT_PASS = '123456';
 
 // ============================================================
